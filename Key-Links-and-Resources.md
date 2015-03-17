@@ -24,3 +24,10 @@
 ## Taiga Proj Mgmt (internal to project team)
 * Internal Issue Tickets: https://tree.taiga.io/project/dazzaji-legalappathon/issues
 * Internal Wiki: https://tree.taiga.io/project/dazzaji-legalappathon/wiki
+
+-----------
+
+# TOOL DETAILS:
+
+## Google Spreadsheet: 
+* https://docs.google.com/a/civics.com/spreadsheets/d/1-YiDPKXVC6xQ358J7XezXhKHfjFZyvorXHU6rxnpiCg/edit#gid=0
