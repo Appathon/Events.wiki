@@ -6,3 +6,11 @@ A legal hackathon is an event that brings together teams of lawyers, policymaker
 [Winning apps in 'Hackcess to Justice' help write wills, navigate disasters and calculate jail time](http://www.abajournal.com/news/article/lawyers_and_developers_take_part_in_inaugural_hackcess_to_justice_legal_hac)
 
 [Hackcess to Justice 2014 is an Access to Justice hackathon presented by the ABA Journal and Loyola Law School](https://hackcesstojustice2014.challengepost.com/)
+## Take a look at these solutions developed during previous hackathons:
+*Due Processr is an app with two purposes. Its Indigency tool calculates likely indigency stats for Massachusetts civil and criminal proceedings and its Sentencing calculator determines sentence based on MA guidelines. - http://dueprocessr.org/
+* Multiple Bill Calculator built by Loyola Law students and professor. Calculates the minimum and maximum sentencing ranges for multiple offenders. http://loyolalawtech.org/projects/
+
+These tools /calculator generally work on any device with a browser - phones, tablets, and desktop computers - and may even works when there is no internet connection. They are typically open source and free to use. 
+
+During legal hackathons, lawyers, law students, developers and perhaps even graphic designers work in “teams”. Each team works to develop a web application or mobile app over the course of the hackathon. At the end of the hackathon, a panel of judges will rate each of the teams' work, and a winning app will be chosen.
+
