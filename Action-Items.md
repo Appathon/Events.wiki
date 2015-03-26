@@ -6,6 +6,17 @@
 * Friday, 10am contacts from ABA and MIT confirm or update event info and announcement
 * To distribute before call, Adriana+Dazza most current versions of: Announcement language (for media blasts by ABA+MIT), the FAQ and the Event Splash Page.
 
+
+## Important: Line Up Supported Example Tools:
+* Line up list providers of good example tools who are willing to provide tutorial and other info customized for Appathon teams to instal, configure and use the tools for projects.  
+* Publish on event website a list of supported tools and individual landing pages for each tool with relevant info and contact information for more support.
+
+## Important: Line Up Prior Example Projects:
+* Line up list of existing good example projects (IE: Starting with the examples proposed from Jonathan Askin and NY Legal Hackers' events and other Legal Hackathons);
+* For projects licensed as open source and written in a modular, extensible way, highlight ideas and approaches to leverage or extend the project in the context of a good Appathon project;
+* Potentially (time permitting) have landing pages for some or all example projects on Appathon event site with more info on the project, contact info, etc.
+
+
 # Other Action Items:
 
 **List and contact info for each of the organizations and individuals who have thus far agreed to play a role as expert reviewer, provider of tools, to participate and work on a project, to provide a physical venue, etc**
@@ -33,20 +44,10 @@ Form gathering projects from individuals with project ideas or from teams that a
 ### Register for Appathon
 * Just embed Eventbrite registration into that page 
 * THis is probably fine for now, but need a double check to ensure basic dates and spelling and links etc are correct
-* Soon (ok after launch announcement) there should be more info on the ticket types # Sponsores:
-
-# Supported Example Tools:
-* Line up list providers of good example tools who are willing to provide tutorial and other info customized for Appathon teams to instal, configure and use the tools for projects.  
-* Publish on event website a list of supported tools and individual landing pages for each tool with relevant info and contact information for more support.
-
-# Prior Example Projects:
-* Line up list of existing good example projects (IE: Starting with the examples proposed from Jonathan Askin and NY Legal Hackers' events and other Legal Hackathons);
-* For projects licensed as open source and written in a modular, extensible way, highlight ideas and approaches to leverage or extend the project in the context of a good Appathon project;
-* Potentially (time permitting) have landing pages for some or all example projects on Appathon event site with more info on the project, contact info, etc.
+* Soon (ok after launch) there should be more info on the ticket types 
 
 ### Sched.org Refinement
-To add session to Sched need to: 
-
+To add session to Sched need to:   
 * Agree on a name for the key phases of this event or at least the name of the period of about a week during which teams are actively working on projects and culminating with the presentation of projects at the final Plenary).  Something like Project Collaboration Period?  Active Hacking?  Teamwork Time?  
 * Agree on the types of sessions.  One type is "Happening Online" vs "Physical Venue" and those can be signaled and filtered using the "Venue" field on Sched.  Other types require a little more thinking.  One way to approach is with "Final Project Presentations" (these should be scheduled before the second Plenary and enable longer presentations than time allows for many projects to all present during the plenary session), Plenary Session (for whatever will happen related to the Appathon at the Plenary sessions in Chicago); "Tools You Can Use" session (going over the supported example tools like CommonAccord, QNA Markup, etc); "Project Pitch" (times for people/teams with ideas for solutions to pitch joining to work on their project and this allows recruiting for certain skills and other needed/desired team members)(could also allow solicitation of other sorts of support potentially, such as donated tools or other stuff... not sure of wisdom of that or tax, other consequences); "Project Example" (session to learn about other good example project), "Kick-Off" and "Closing" session to start the online event not too long after joint MIT-ABA announcement and to close the online event including a recap of the Plenary Session not long after the end of the Plenary session (maybe immediately after but not more than a few days after) and also some more instructional or educational sessions for "interview" of people who have a lot of valuable insight and expertise into the problems, solutions, skills, etc relevant to the Appathon.  Time and resource permitting, MIT also has templates that can be customized and used to schedule additional deeper programming like "Panel Discussions" "Hand-On Workshops" and "Brainstorming" sessions.   
 * Add key session marking the start of the period of active hacking (basically a "kick-off" session to go through the (by then) final guidance for teams and offering probably allowing an opportunity for any open questions.
