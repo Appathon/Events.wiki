@@ -22,5 +22,13 @@ To showcase the innovation and problem solving applications, tools, calculators 
 The Legal Appathon is an event both for fully virtual participation by individuals and teams as well as supporting teams working in participating physical venues. Venues are tentatively expected so far in Brooklyn, Boston and Seattle. The online event will connect with conference activities in Chicago at the ABA TECHSHOW. 
 
 ### Appathon Timeline
+* Wednesday April 8 
+    “Round 1” hacking begins
+* Sunday April 12
+    Round 1 Hacking Ends (freeze until Wed April 15th 9pm), Videos Submitted (and uploaded to YouTube) with Project Form 
+   Feedback and Critiquing Period Begins
+Feedback can come from public comments on the YouTube page for each submission but we will also identify experts and leaders to focus each specific project.  
+* Wednesday April 15 7.30pm – 9pm 
+During the ABA TECHSHOW reception, we will showcase the apps being developed to attendees. We will solicit live feedback from the audience. A panel of experts will be leading the conversation. 
 
 
