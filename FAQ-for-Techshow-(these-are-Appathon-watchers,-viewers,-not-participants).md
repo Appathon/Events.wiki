@@ -21,6 +21,12 @@ To showcase the innovation and problem solving applications, tools, calculators 
 
 The Legal Appathon is an event both for fully virtual participation by individuals and teams as well as supporting teams working in participating physical venues. Venues are tentatively expected so far in Brooklyn, Boston and Seattle. The online event will connect with conference activities in Chicago at the ABA TECHSHOW. 
 
+## When and where does the actual hacking/coding happen?
+This is a virtual/remote hackathon teams will be off-site. 
+
+## Most hackathons are run like contests, who determines the “winner” of the ABA TECHSHOW / MIT Appathon?
+Rather than make this about "winners" our Appathon is going to award superlatives in best of class categories. We want to see all projects, teams and participants feel rewarded. 
+
 ## Appathon Timeline
 
 ### Wednesday April 8 
