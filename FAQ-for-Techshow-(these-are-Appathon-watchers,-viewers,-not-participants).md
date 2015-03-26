@@ -32,5 +32,12 @@ The Legal Appathon is an event both for fully virtual participation by individua
 
 ### Wednesday April 15 7.30pm – 9pm 
 * During the ABA TECHSHOW reception, we will showcase the apps being developed to attendees. We will solicit live feedback from the audience. A panel of experts will be leading the conversation. 
+* Round 2 hacking begins: Teams may begin working on their projects again, incorporating suggestions, ideas, feedback
+
+## Friday April 17 6pm
+* Round 2 Hacking Ends, teams must submit final projects
+
+### Saturday April 18
+* During closing remarks of TECHSHOW Brett will close out the appathon showcasing the "Best of" Apps
 
 
