@@ -15,4 +15,12 @@ These tools /calculator generally work on any device with a browser - phones, ta
 During legal hackathons, lawyers, law students, developers and perhaps even graphic designers work in “teams”. Each team works to develop a web application or mobile app over the course of the hackathon. At the end of the hackathon, a panel of judges will rate each of the teams' work, and a winning app will be chosen.
 
 ## What is the goal of the ABA  / MIT Appathon?
-To showcase the innovation and problem solving applications, tools, calculators being developed by the legal hacking community. MIT has been a leader in this 
+To showcase the innovation and problem solving applications, tools, calculators being developed by the legal hacking community. MIT has been a leader in this area and the ABA TECHSHOW is thrilled to have them as our partner for this event.
+
+## Where will it be held and when?
+
+The Legal Appathon is an event both for fully virtual participation by individuals and teams as well as supporting teams working in participating physical venues. Venues are tentatively expected so far in Brooklyn, Boston and Seattle. The online event will connect with conference activities in Chicago at the ABA TECHSHOW. 
+
+### Appathon Timeline
+
+
