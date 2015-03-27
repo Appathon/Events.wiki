@@ -3,7 +3,7 @@ ABA Techshow & MIT Media Lab
 ## What is a hackathon and specifically, a “legal” hackathon?
 A legal hackathon is an event that brings together teams of lawyers, policymakers, academics, and technologists to develop innovative, on-the-spot solutions to challenging legal issues. We are going to call our event an “appathon”. Generally a theme is announced and in past legal hackathons that has focused on access to justice. Ours will be geared toward developing a tool, a widget, an app that helps lawyers, our general target audience.
 
-### Here are articles about the origins of Legal Hacking:
+### A couple articles about the origins of Legal Hacking
 [Hacking the Law](http://www.americanbar.org/content/newsletter/publications/law_practice_today_home/lpt-archives/2014/january14/hacking-the-law.html)
 
 [Legal Hackathon Challenges Lawyers to Think Like Hackers](http://www.huffingtonpost.com/2012/04/17/legal-hackathon-lawyers-hackers-brooklyn-law-school_n_1431038.html)
