@@ -2,6 +2,12 @@
 ABA Techshow & MIT Media Lab
 ## What is a hackathon and specifically, a “legal” hackathon?
 A legal hackathon is an event that brings together teams of lawyers, policymakers, academics, and technologists to develop innovative, on-the-spot solutions to challenging legal issues. We are going to call our event an “appathon”. Generally a theme is announced and in past legal hackathons that has focused on access to justice. Ours will be geared toward developing a tool, a widget, an app that helps lawyers, our general target audience.
+
+### Here are articles about the origins of Legal Hacking:
+[Hacking the Law](http://www.americanbar.org/content/newsletter/publications/law_practice_today_home/lpt-archives/2014/january14/hacking-the-law.html)
+
+[Legal Hackathon Challenges Lawyers to Think Like Hackers](Legal Hackathon Challenges Lawyers to Think Like Hackers)
+
 ### Here are articles about two successful and well publicized legal hackathons
 [Winning apps in 'Hackcess to Justice' help write wills, navigate disasters and calculate jail time](http://www.abajournal.com/news/article/lawyers_and_developers_take_part_in_inaugural_hackcess_to_justice_legal_hac)
 
@@ -9,6 +15,8 @@ A legal hackathon is an event that brings together teams of lawyers, policymaker
 ## Take a look at these solutions developed during previous hackathons:
 * Due Processr is an app with two purposes. Its Indigency tool calculates likely indigency stats for Massachusetts civil and criminal proceedings and its Sentencing calculator determines sentence based on MA guidelines. - http://dueprocessr.org/
 * Multiple Bill Calculator built by Loyola Law students and professor. Calculates the minimum and maximum sentencing ranges for multiple offenders. http://loyolalawtech.org/projects/
+
+
 
 These tools /calculator generally work on any device with a browser - phones, tablets, and desktop computers - and may even works when there is no internet connection. They are typically open source and free to use. 
 
