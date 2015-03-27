@@ -5,6 +5,7 @@ A legal hackathon is an event that brings together teams of lawyers, policymaker
 
 ### Here are articles about the origins of Legal Hacking:
 [Hacking the Law](http://www.americanbar.org/content/newsletter/publications/law_practice_today_home/lpt-archives/2014/january14/hacking-the-law.html)
+
 [Legal Hackathon Challenges Lawyers to Think Like Hackers](http://www.huffingtonpost.com/2012/04/17/legal-hackathon-lawyers-hackers-brooklyn-law-school_n_1431038.html)
 
 ### Here are articles about two successful and well publicized legal hackathons
