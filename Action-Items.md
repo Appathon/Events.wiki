@@ -1,11 +1,13 @@
 # Top Item: Sponsors
 * Identify Sponsors and what to do with them 
 * Adriana and Dazza
+* March 30 Update: Based on coordinating call on Friday with the ABA & MIT, ABA will get sponsorship for in-person event and MIT will get sponsorship for online event.  MIT will use term "event supporters" so as not to cause confusion with "sponsors" of Chicago event.  Online site will include thank you page for "event supporters" of online event and also thank "Thomson Reuters" for support of in-person.
+
+# CLE Educational Agreement for ABA
+* Dazza to send Joshua updated draft March 30 or 31 reflecting somewhat broader concept of team project. 
 
 # Top Item: Launch Plan
-* Friday, 10am contacts from ABA and MIT confirm or update event info and announcement
-* To distribute before call, Adriana+Dazza most current versions of: Announcement language (for media blasts by ABA+MIT), the FAQ and the Event Splash Page.
-
+* Update March 30:  Based on call Friday, coordinated event "call for participation" and social media blast planned for this week.  MIT suggests Wednesday so as to tighten up the media language and invitation video, more detailed event flow and publish landing pages for signup to work on a team or be a reviewer.
 
 ## Important: Line Up Supported Example Tools:
 * Line up list providers of good example tools who are willing to provide tutorial and other info customized for Appathon teams to instal, configure and use the tools for projects.  
@@ -76,4 +78,3 @@ To add session to Sched need to:
 * These "Feedback Panel" members could possibly also be provided a simple way to pose questions to team in a live hangout session and/or via forms with short periods for the team to compose their reply. QNA with "Feedback Panel" members could be optional - especially if there is a large volume of such users and many questions.  
 * With a little more developer support, the current flow and functions could be expanded a little more to allow the questions posed by members of a "Feedback Panel" to be rated by other Feedback Panelists, by invited "Review Panelists" and/or by the general viewing audience.  Rating can easily be filtered by the role of the rater and sorted from most to least rating in a dynamic dashboard widget.  
 * Finally, with a little more development time, the top rated additional questions could be automatically added to a small list of "mandatory" questions along with those posed by the "Review Panel" thereby using one of the key design patterns of the Personal Media Platform using automated parliamentary and other formal workflows to enable very large scale participatory ideation, deliberation and decision making.  
-
