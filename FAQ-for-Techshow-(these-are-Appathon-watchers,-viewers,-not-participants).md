@@ -8,6 +8,8 @@ A legal hackathon is an event that brings together teams of lawyers, policymaker
 
 [Legal Hackathon Challenges Lawyers to Think Like Hackers](http://www.huffingtonpost.com/2012/04/17/legal-hackathon-lawyers-hackers-brooklyn-law-school_n_1431038.html)
 
+[Mind Map on the Original BLIP Clinic Legal Hackathons](http://legalhackathon.blipclinic.org/mindmap)
+
 ### Here are articles about two successful and well publicized legal hackathons
 [Winning apps in 'Hackcess to Justice' help write wills, navigate disasters and calculate jail time](http://www.abajournal.com/news/article/lawyers_and_developers_take_part_in_inaugural_hackcess_to_justice_legal_hac)
 
